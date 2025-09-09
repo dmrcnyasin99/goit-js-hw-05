@@ -2,7 +2,8 @@ const getUsersWithFriend = (users, friendName) => {
   return users.filter((user) => user.friends.includes(friendName));
 };
 
-const allUsers = [
+// Test
+const allUsers2 = [
   { name: "Moore Hensley", friends: ["Sharron Pace"] },
   { name: "Sharlene Bush", friends: ["Briana Decker", "Sharron Pace"] },
   { name: "Ross Vazquez", friends: ["Marilyn Mcintosh", "Padilla Garrison", "Naomi Buckner"] },
@@ -12,6 +13,6 @@ const allUsers = [
   { name: "Sheree Anthony", friends: ["Goldie Gentry", "Briana Decker"] },
 ];
 
-console.log(getUsersWithFriend(allUsers, "Briana Decker"));
-console.log(getUsersWithFriend(allUsers, "Goldie Gentry"));
-console.log(getUsersWithFriend(allUsers, "Adrian Cross"));
+console.log(getUsersWithFriend(allUsers2, "Briana Decker"));
+console.log(getUsersWithFriend(allUsers2, "Goldie Gentry"));
+console.log(getUsersWithFriend(allUsers2, "Adrian Cross"));

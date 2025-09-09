@@ -1,10 +1,11 @@
 const getTotalBalanceByGender = (users, gender) => {
-  return users.reduce((total, user) => {
-    return user.gender === gender ? total + user.balance : total;
-  }, 0);
+  return users
+    .filter((user) => user.gender === gender)
+    .reduce((total, user) => total + user.balance, 0);
 };
 
-const allUsers = [
+// Test
+const allUsers4 = [
   { name: "Moore Hensley", gender: "male", balance: 2811 },
   { name: "Sharlene Bush", gender: "female", balance: 3821 },
   { name: "Ross Vazquez", gender: "male", balance: 3793 },
@@ -14,5 +15,5 @@ const allUsers = [
   { name: "Sheree Anthony", gender: "female", balance: 2764 },
 ];
 
-console.log(getTotalBalanceByGender(allUsers, "male"));   // 12053
-console.log(getTotalBalanceByGender(allUsers, "female")); // 8863
+console.log(getTotalBalanceByGender(allUsers4, "male"));   // 12053
+console.log(getTotalBalanceByGender(allUsers4, "female")); // 8863
